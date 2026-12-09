@@ -1,7 +1,0 @@
-/workspaces/bigdata-learning/kmeans-mapreduce/src/main/java/KReducer.java
-/workspaces/bigdata-learning/kmeans-mapreduce/src/main/java/PointWritable.java
-/workspaces/bigdata-learning/kmeans-mapreduce/src/main/java/Main.java
-/workspaces/bigdata-learning/kmeans-mapreduce/src/main/java/KIterationPointsReducer.java
-/workspaces/bigdata-learning/kmeans-mapreduce/src/main/java/KMapper.java
-/workspaces/bigdata-learning/kmeans-mapreduce/src/main/java/KCombiner.java
-/workspaces/bigdata-learning/kmeans-mapreduce/src/main/java/KIterationPointsMapper.java

@@ -1,7 +1,0 @@
-PointWritable.class
-Main.class
-KCombiner.class
-KIterationPointsMapper.class
-KIterationPointsReducer.class
-KMapper.class
-KReducer.class
